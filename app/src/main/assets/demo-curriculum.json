@@ -1,0 +1,184 @@
+{
+  "Community Health Nursing": {
+    "instructor": "Dr Neha Sharma",
+    "topics": [
+      {
+        "topic": "Introduction to Community Health",
+        "subtopics": [
+          { "name": "Concepts of Health & Disease - Part 1", "duration": "00:44:30" },
+          { "name": "Levels of Prevention & Primary Health Care", "duration": "00:52:15" },
+          { "name": "Health Care Delivery System in India", "duration": "00:41:20" },
+          { "name": "Community Health Committees - MCQ Discussion", "duration": "00:36:40" }
+        ]
+      },
+      {
+        "topic": "Epidemiology",
+        "subtopics": [
+          { "name": "Epidemiological Triad & Dynamics of Transmission", "duration": "00:48:10" },
+          { "name": "Measures of Morbidity & Mortality", "duration": "00:55:00" },
+          { "name": "Study Designs - Cohort & Case Control", "duration": "00:46:25" },
+          { "name": "Screening Tests & Sensitivity/Specificity", "duration": "00:39:50" }
+        ]
+      },
+      {
+        "topic": "National Health Programmes",
+        "subtopics": [
+          { "name": "RMNCH+A & Immunization Schedule", "duration": "00:51:10" },
+          { "name": "NTEP, NVBDCP & NACO Guidelines", "duration": "00:43:35" },
+          { "name": "Biomedical Waste Management Rules", "duration": "00:34:20" }
+        ]
+      }
+    ]
+  },
+  "Midwifery and Obstetrical Nursing": {
+    "instructor": "Dr Ritu Bansal",
+    "topics": [
+      {
+        "topic": "Anatomy of Female Pelvis & Fertilization",
+        "subtopics": [
+          { "name": "Pelvic Diameters & Types of Pelvis", "duration": "00:46:45" },
+          { "name": "Fetal Skull Landmarks & Diameters", "duration": "00:38:20" },
+          { "name": "Placenta Development & Fetal Circulation", "duration": "00:51:30" }
+        ]
+      },
+      {
+        "topic": "Antenatal Care & Normal Labour",
+        "subtopics": [
+          { "name": "Physiological Changes in Pregnancy", "duration": "00:49:10" },
+          { "name": "Antenatal Assessment & Leopold Maneuvers", "duration": "00:42:15" },
+          { "name": "Stages of Normal Labour & Partograph", "duration": "00:56:40" },
+          { "name": "Active Management of Third Stage of Labour", "duration": "00:37:50" }
+        ]
+      },
+      {
+        "topic": "High Risk Pregnancy",
+        "subtopics": [
+          { "name": "Hypertensive Disorders & Eclampsia", "duration": "00:54:20" },
+          { "name": "Antepartum & Postpartum Haemorrhage", "duration": "00:58:00" },
+          { "name": "Gestational Diabetes & Rh Incompatibility", "duration": "00:44:10" }
+        ]
+      }
+    ]
+  },
+  "Child Health Nursing": {
+    "instructor": "Dr Amanpreet Kaur",
+    "topics": [
+      {
+        "topic": "Growth and Development",
+        "subtopics": [
+          { "name": "Developmental Milestones - Gross & Fine Motor", "duration": "00:47:15" },
+          { "name": "Growth Charts & Anthropometry", "duration": "00:39:40" },
+          { "name": "Newborn Assessment & APGAR Scoring", "duration": "00:45:30" }
+        ]
+      },
+      {
+        "topic": "Paediatric Emergencies & Disorders",
+        "subtopics": [
+          { "name": "Neonatal Resuscitation Protocol", "duration": "00:52:00" },
+          { "name": "Congenital Heart Diseases - Cyanotic vs Acyanotic", "duration": "00:55:25" },
+          { "name": "IMNCI & Diarrhoeal Dehydration Management", "duration": "00:41:15" }
+        ]
+      }
+    ]
+  },
+  "Medical Surgical Nursing (Surgery)": {
+    "instructor": "Dr Vikram Sethi",
+    "topics": [
+      {
+        "topic": "Perioperative & OT Nursing",
+        "subtopics": [
+          { "name": "Preoperative Preparation & Surgical Safety Checklist", "duration": "00:43:30" },
+          { "name": "Anaesthesia Types & Post-Op Complications", "duration": "00:49:10" },
+          { "name": "Surgical Instruments, Sutures & Drains", "duration": "00:51:45" }
+        ]
+      },
+      {
+        "topic": "Trauma, Burns & Wound Care",
+        "subtopics": [
+          { "name": "Rule of Nines & Parkland Fluid Resuscitation", "duration": "00:46:20" },
+          { "name": "Shock Classification & Management", "duration": "00:44:50" }
+        ]
+      }
+    ]
+  },
+  "Medical Surgical Nursing (Medicine)": {
+    "instructor": "Dr Shrikant Verma",
+    "topics": [
+      {
+        "topic": "Fluid, Electrolyte & Acid-Base Balance",
+        "subtopics": [
+          { "name": "IV Fluids - Isotonic, Hypotonic & Hypertonic", "duration": "00:45:10" },
+          { "name": "Sodium, Potassium & Calcium Imbalances", "duration": "00:57:30" },
+          { "name": "ABG Interpretation - Step-by-Step Numericals", "duration": "00:52:40" }
+        ]
+      },
+      {
+        "topic": "Cardiovascular & Respiratory Disorders",
+        "subtopics": [
+          { "name": "ECG Basics & Life-Threatening Arrhythmias", "duration": "01:01:20" },
+          { "name": "Myocardial Infarction & Heart Failure", "duration": "00:48:35" },
+          { "name": "COPD, Asthma & Mechanical Ventilation Basics", "duration": "00:53:15" }
+        ]
+      },
+      {
+        "topic": "Endocrine & Neurological Emergencies",
+        "subtopics": [
+          { "name": "DKA vs HHS & Thyroid Storm", "duration": "00:46:00" },
+          { "name": "Glasgow Coma Scale, Stroke & Raised ICP", "duration": "00:50:25" }
+        ]
+      }
+    ]
+  },
+  "Nursing Foundation": {
+    "instructor": "Dr Pooja Arora",
+    "topics": [
+      {
+        "topic": "Vital Signs & Clinical Procedures",
+        "subtopics": [
+          { "name": "Temperature, Pulse, Respiration & Blood Pressure", "duration": "00:42:10" },
+          { "name": "Oxygen Therapy Devices & Nebulization", "duration": "00:38:55" },
+          { "name": "Nasogastric Tube Insertion & Catheterization", "duration": "00:47:30" }
+        ]
+      },
+      {
+        "topic": "Medication Administration & Infection Control",
+        "subtopics": [
+          { "name": "Drug Dose & IV Drip Rate Calculations", "duration": "00:49:40" },
+          { "name": "Injection Routes, Sites & Needle Gauges", "duration": "00:44:20" },
+          { "name": "Hand Hygiene, PPE & Sterilization Methods", "duration": "00:41:00" }
+        ]
+      }
+    ]
+  },
+  "Pharmacology": {
+    "instructor": "Dr Harpreet Singh",
+    "topics": [
+      {
+        "topic": "General & Autonomic Pharmacology",
+        "subtopics": [
+          { "name": "Pharmacokinetics & Pharmacodynamics", "duration": "00:43:25" },
+          { "name": "Cholinergic & Adrenergic Emergency Drugs", "duration": "00:51:15" }
+        ]
+      },
+      {
+        "topic": "Systemic Pharmacology & Antidotes",
+        "subtopics": [
+          { "name": "Antihypertensives, Diuretics & Anticoagulants", "duration": "00:54:00" },
+          { "name": "Antimicrobials & High-Yield Antidotes Table", "duration": "00:48:45" }
+        ]
+      }
+    ]
+  },
+  "Microbiology": {
+    "instructor": "Dr Sunita Rao",
+    "topics": [
+      {
+        "topic": "Bacteriology, Virology & Immunity",
+        "subtopics": [
+          { "name": "Gram Positive & Gram Negative High-Yield Pathogens", "duration": "00:46:15" },
+          { "name": "Hospital Acquired Infections & Hypersensitivity", "duration": "00:39:30" }
+        ]
+      }
+    ]
+  }
+}
